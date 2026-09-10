@@ -2,6 +2,10 @@
 
 Dashboard interactivo de un modelo MMM (Marketing Mix Modeling) desarrollado para defender el presupuesto anual de marketing de 12 M€ de K-Moda, una marca de moda ficticia del caso práctico UAX.
 
+## Dashboard
+
+**Dashboard interactivo:** [proyecto-dwh-salud-alvaro-santamaria.streamlit.app](https://kmoda-mmm-alvaro-santamaria.streamlit.app/)
+
 ## Contenido
 
 - **Resumen ejecutivo** — KPIs principales, descomposición de ventas y reasignación propuesta.
